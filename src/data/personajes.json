@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "nombre": "Sheldon Cooper",
+    "actor": "Jim Parsons",
+    "edad": 40,
+    "ocupacion": "Físico teórico",
+    "estado": "Activo",
+    "fraseIconica": "Bazinga!",
+    "grupo": "Amigos"
+  },
+  {
+    "id": 2,
+    "nombre": "Leonard Hofstadter",
+    "actor": "Johnny Galecki",
+    "edad": 38,
+    "ocupacion": "Físico experimental",
+    "estado": "Activo",
+    "fraseIconica": "Our babies will be smart and beautiful.",
+    "grupo": "Amigos"
+  },
+  {
+    "id": 3,
+    "nombre": "Penny",
+    "actor": "Kaley Cuoco",
+    "edad": 35,
+    "ocupacion": "Actriz / Vendedora farmacéutica",
+    "estado": "Activo",
+    "fraseIconica": "Sweetie...",
+    "grupo": "Amigos"
+  },
+  {
+    "id": 4,
+    "nombre": "Howard Wolowitz",
+    "actor": "Simon Helberg",
+    "edad": 37,
+    "ocupacion": "Ingeniero aeroespacial",
+    "estado": "Activo",
+    "fraseIconica": "I'm an astronaut!",
+    "grupo": "Amigos"
+  },
+  {
+    "id": 5,
+    "nombre": "Rajesh Koothrappali",
+    "actor": "Kunal Nayyar",
+    "edad": 36,
+    "ocupacion": "Astrofísico",
+    "estado": "Activo",
+    "fraseIconica": "I can't talk to women unless I'm drunk.",
+    "grupo": "Amigos"
+  },
+  {
+    "id": 6,
+    "nombre": "Amy Farrah Fowler",
+    "actor": "Mayim Bialik",
+    "edad": 38,
+    "ocupacion": "Neurobióloga",
+    "estado": "Activo",
+    "fraseIconica": "I'm a neurobiologist.",
+    "grupo": "Pareja de Sheldon"
+  },
+  {
+    "id": 7,
+    "nombre": "Bernadette Rostenkowski",
+    "actor": "Melissa Rauch",
+    "edad": 34,
+    "ocupacion": "Microbióloga",
+    "estado": "Activo",
+    "fraseIconica": "I am not cute, I'm deadly.",
+    "grupo": "Pareja de Howard"
+  }
+]
